@@ -1,0 +1,2 @@
+"""Text analysis sidecar package."""
+
